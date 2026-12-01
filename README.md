@@ -2,7 +2,7 @@
 
 # Bonaventura Octavito Cahyawan
 
-**Backend Engineer** · Web3 Payroll · Application & AI Security
+**Backend Engineer** · Web3 Payroll · Cybersecurity
 
 Yogyakarta, Indonesia 🇮🇩 · UTC+7 · Open to remote backend / security roles
 
@@ -20,7 +20,7 @@ I'm a backend engineer who builds systems that move **money and business data** 
 
 - 🏢 **Backend Developer @ [OMNI IT Consulting](https://github.com/omni-it)**: designing and shipping ERP features with Laravel and PostgreSQL
 - 🚀 **Founder @ itskindalabs**: a small product lab in Yogyakarta; flagship product is **Payana**
-- 🔐 **Currently going deep on** application security and AI/LLM security
+- 🔐 **Currently going deep on** cybersecurity, moving toward a security engineering career
 - 🎓 B.Comp. in Informatics, Universitas Atma Jaya Yogyakarta (2026)
 
 ## Engineering principles
@@ -95,7 +95,7 @@ Payroll infrastructure where salaries **stream in real time** instead of arrivin
 
 ## Now
 
-- 🔐 Studying AI/LLM security: prompt injection, agent tool abuse, model supply chain
+- 🔐 Building a cybersecurity foundation: SOC Analyst, pentester
 - 🛠️ Running a self-hosted AI agent setup in Docker for research & automation
 - ✍️ Writing about engineering careers in the AI era
 
