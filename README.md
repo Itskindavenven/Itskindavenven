@@ -1,10 +1,8 @@
 <div align="center">
+  <img src="./assets/terminal.svg" alt="vito@itskindalabs — Backend Engineer, Web3 payroll, cybersecurity" width="720" />
+</div>
 
-# Bonaventura Octavito Cahyawan
-
-**Backend Engineer** · Web3 Payroll · Cybersecurity
-
-Yogyakarta, Indonesia 🇮🇩 · UTC+7 · Open to remote backend / security roles
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
