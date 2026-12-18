@@ -16,7 +16,7 @@
 
 I'm a backend engineer who builds systems that move **money and business data** where correctness matters: ERP modules in production by day, and an on-chain payroll protocol by night.
 
-- 🏢 **Backend Developer @ [OMNI IT Consulting](https://github.com/omni-it)**: designing and shipping ERP features with Laravel and PostgreSQL
+- 🏢 **Backend Developer**: designing and shipping ERP features with Laravel and PostgreSQL
 - 🚀 **Founder @ itskindalabs**: a small product lab in Yogyakarta; flagship product is **Payana**
 - 🔐 **Currently going deep on** cybersecurity, moving toward a security engineering career
 - 🎓 B.Comp. in Informatics, Universitas Atma Jaya Yogyakarta (2026)
@@ -50,7 +50,7 @@ Payroll infrastructure where salaries **stream in real time** instead of arrivin
 
 ### 🧾 Enterprise systems (private)
 
-- **ERP platforms @ OMNI IT Consulting**: backend modules for client ERP and admin panels (Laravel, PostgreSQL)
+- **ERP platforms**: backend modules for client ERP and admin panels (Laravel, PostgreSQL)
 - **Procurement system @ BCA** (1-year internship): backend services built with Java Spring Boot for an enterprise banking environment
 
 ---
