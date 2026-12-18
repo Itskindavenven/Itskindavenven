@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/terminal.svg" alt="vito@itskindalabs — Backend Engineer, Web3 payroll, cybersecurity" width="720" />
+  <img src="./assets/terminal.svg?v=2" alt="vito@itskindalabs — Backend Engineer, Web3 payroll, cybersecurity" width="720" />
 </div>
 
 <div align="center">
